@@ -23,7 +23,11 @@
    "novedades": "Amigos: ver actividad y rutinas de tus amigos\nPolítica de privacidad\nCompartir app\n1RM mejorado\nSugerencia de ejercicios en las rutinas\nProgreso en ejercicios con gráfica de tiempo (Apartado de progreso)"
   }
  },
- "anuncio": null,
+ "anuncio": {
+  "id": "mydcit3s",
+  "titulo": "VERSIÓN 3.0",
+  "texto": "NOVEDADES 3.0:\n(App base)\nAmigos: ver actividad y rutinas de tus amigos\nPolítica de privacidad\nCompartir app\n1RM mejorado\nSugerencia de ejercicios en las rutinas\nProgreso en ejercicios con gráfica de tiempo (Apartado de progreso)"
+ },
  "ejercicios": null,
  "alias": {},
  "rutinas": [],
