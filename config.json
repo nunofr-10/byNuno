@@ -1,14 +1,18 @@
 {
  "v": 1,
  "version": {
-  "codigo": 4,
-  "nombre": "2.2",
-  "minimo": 4
+  "codigo": 10,
+  "nombre": "2.8",
+  "minimo": 10
  },
  "versiones": {
   "4": {
    "nombre": "2.2",
    "novedades": "byNuno Training Instalado"
+  },
+  "10": {
+   "nombre": "2.8",
+   "novedades": "Amigos: ver estadísticas y rutinas de tus amigos\nPolítica de privacidad"
   }
  },
  "anuncio": null,
