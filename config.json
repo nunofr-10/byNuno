@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "version": {
+  "codigo": 4,
+  "nombre": "2.2",
+  "minimo": 4
+ },
+ "versiones": {
+  "4": {
+   "nombre": "2.2",
+   "novedades": "byNuno Training Instalado"
+  }
+ },
+ "anuncio": null,
+ "ejercicios": null,
+ "alias": {},
+ "rutinas": []
+}
