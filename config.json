@@ -14,5 +14,8 @@
  "anuncio": null,
  "ejercicios": null,
  "alias": {},
- "rutinas": []
+ "rutinas": [],
+ "usuarios": {
+  "clave": "BHV2Duc+ckoM9s0ARA/42Ljpkbib04k2aeIvYC9oVis6TqPP54RWIbOfiSCfGgqgLhfFascQrjeXhS7/iIrRHyQ="
+ }
 }
