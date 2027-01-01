@@ -1,9 +1,9 @@
 {
  "v": 1,
  "version": {
-  "codigo": 10,
-  "nombre": "2.8",
-  "minimo": 10
+  "codigo": 11,
+  "nombre": "2.9",
+  "minimo": 11
  },
  "versiones": {
   "4": {
@@ -13,6 +13,10 @@
   "10": {
    "nombre": "2.8",
    "novedades": "Amigos: ver estadísticas y rutinas de tus amigos\nPolítica de privacidad"
+  },
+  "11": {
+   "nombre": "2.9",
+   "novedades": "Amigos: ver actividad y rutinas de tus amigos\nPolítica de privacidad\nCompartir app"
   }
  },
  "anuncio": null,
