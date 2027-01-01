@@ -1,9 +1,9 @@
 {
  "v": 1,
  "version": {
-  "codigo": 11,
-  "nombre": "2.9",
-  "minimo": 11
+  "codigo": 12,
+  "nombre": "3.0",
+  "minimo": 12
  },
  "versiones": {
   "4": {
@@ -17,6 +17,10 @@
   "11": {
    "nombre": "2.9",
    "novedades": "Amigos: ver actividad y rutinas de tus amigos\nPolítica de privacidad\nCompartir app"
+  },
+  "12": {
+   "nombre": "3.0",
+   "novedades": "Amigos: ver actividad y rutinas de tus amigos\nPolítica de privacidad\nCompartir app\n1RM mejorado\nSugerencia de ejercicios en las rutinas\nProgreso en ejercicios con gráfica de tiempo (Apartado de progreso)"
   }
  },
  "anuncio": null,
